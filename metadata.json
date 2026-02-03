@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ElectroSafe Pro",
+  "description": "An advanced smart non-contact electrical safety monitoring and alert system with AI-driven diagnostics and real-time visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
